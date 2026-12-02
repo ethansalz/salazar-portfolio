@@ -1,10 +1,13 @@
 (function () {
   // Apply the saved theme as early as possible to avoid a flash. Default: light.
+  var theme = 'light';
   try {
-    document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'light');
-  } catch (e) {
-    document.documentElement.setAttribute('data-theme', 'light');
-  }
+    var queryTheme = new URLSearchParams(location.search).get('theme');
+    theme = queryTheme === 'dark' || queryTheme === 'light'
+      ? queryTheme
+      : (localStorage.getItem('theme') || 'light');
+  } catch (e) {}
+  document.documentElement.setAttribute('data-theme', theme);
 
   // Wire up the toggle button once the DOM is ready.
   document.addEventListener('DOMContentLoaded', function () {

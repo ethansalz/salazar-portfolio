@@ -14,7 +14,7 @@
     <!--========== HEADER / NAV ==========-->
     <header class="site-header">
       <div class="container header-inner">
-        <div class="logo">Ethan<span>Salazar</span></div>
+        <a class="logo" href="#home">Ethan <span>Salazar</span></a>
 
         <nav class="nav">
           <a href="#home">Home</a>
@@ -32,59 +32,64 @@
 
     <!--========== HERO ==========-->
     <main id="home" class="hero">
-      <div class="container hero-inner">
-        <section class="hero-text">
-          <div style="font-family:var(--mono);font-size:11px;color:var(--accent);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:20px;animation:fadeUp 0.5s ease 0.1s both;">
-            <b>Mechanical Engineering &amp; Program Management</b>
-          </div>
-          <h1>From prototype to production</h1>
+      <div class="container">
+        <p class="eyebrow">Mechanical engineering</p>
+        <h1>From prototype to production.</h1>
+        <div class="hero-rule"></div>
+        <div class="hero-lead">
           <p>
             Mechanical engineer and recent UT Austin graduate supporting Starlink in Austin, TX.
             I like building hardware and the processes that get it to production. Across five
-            internships, I've supported high volume production lines across multiple countries, designed and delivered 
+            internships, I've supported high volume production lines across multiple countries, designed and delivered
             hundreds of battery packs, and built vehicle telemetry, test hardware, and factory automation tools from scratch.
           </p>
           <div class="hero-actions">
-            <a href="#projects" class="btn primary">View Projects</a>
-            <a href="#experience" class="btn outline">View Experience</a>
+            <a href="#projects" class="btn primary">View projects</a>
+            <a href="#experience" class="btn outline">View experience</a>
           </div>
+        </div>
 
-        <!--<div class="hero-stats">
-            <div class="hero-stat">
-              <span class="hero-stat-val">10</span>
-              <span class="hero-stat-label">Production Lines</span>
-            </div>
-            <div class="hero-stat">
-              <span class="hero-stat-val">75+</span>
-              <span class="hero-stat-label">Test Articles</span>
-            </div>
-            <div class="hero-stat">
-              <span class="hero-stat-val">8+</span>
-              <span class="hero-stat-label">Teams Coordinated</span>
-            </div>
-          </div> -->
-        </section>
+        <div class="stat-row">
+          <div>
+            <span class="stat-kicker">Now at SpaceX</span>
+            <span class="stat-note">Supporting Starlink in Austin, after production, test, and design roles in batteries.</span>
+          </div>
+          <div class="stat">
+            <span class="stat-val">5</span>
+            <span class="stat-label">Internships</span>
+          </div>
+          <div class="stat">
+            <span class="stat-val">10</span>
+            <span class="stat-label">Production lines</span>
+          </div>
+          <div class="stat">
+            <span class="stat-val">75+</span>
+            <span class="stat-label">Test articles</span>
+          </div>
+        </div>
 
         <aside class="hero-wall" aria-label="Companies and institutions I have worked with and studied at">
           <div class="hero-wall-label">Previous</div>
-          <div class="hero-wall-grid">
-            <div class="logo-tile logo-tile--wide">
+          <div class="logo-row">
+            <div class="logo-tile">
               <img class="logo-img logo-light" src="img/logos/wall/phd-black.png" alt="PHD Energy" />
               <img class="logo-img logo-dark" src="img/logos/wall/phd-white.png" alt="PHD Energy" />
             </div>
-            <div class="logo-tile logo-tile--wide">
+            <div class="logo-tile">
               <img class="logo-img logo-light" src="img/logos/wall/mitlin-black.png" alt="MITLIN Research Group" />
               <img class="logo-img logo-dark" src="img/logos/wall/mitlin-white.png" alt="MITLIN Research Group" />
             </div>
-            <div class="logo-tile logo-tile--tall">
+            <div class="logo-tile">
               <img class="logo-img" src="img/logos/wall/tesla.png" alt="Tesla" />
             </div>
-            <div class="logo-tile logo-tile--tall">
+            <div class="logo-tile">
               <img class="logo-img logo-light" src="img/logos/wall/ut-black.png" alt="The University of Texas at Austin" />
               <img class="logo-img logo-dark" src="img/logos/wall/ut-white.png" alt="The University of Texas at Austin" />
             </div>
-            <div class="hero-wall-sublabel">Current</div>
-            <div class="logo-tile logo-tile--wide">
+          </div>
+          <div class="hero-wall-label">Current</div>
+          <div class="logo-row">
+            <div class="logo-tile">
               <img class="logo-img logo-light" src="img/logos/wall/spacex-black.png" alt="SpaceX" />
               <img class="logo-img logo-dark" src="img/logos/wall/spacex-white.png" alt="SpaceX" />
             </div>
@@ -96,8 +101,8 @@
     <!--========== PROJECTS ==========-->
     <section id="projects" class="section">
       <div class="container">
-        <div class="section-label">// 01</div>
-        <h2>Selected Projects</h2>
+        <div class="section-label">Selected work</div>
+        <h2>Selected projects.</h2>
         <p class="section-intro">
           A few of my public academic and personal projects.
         </p>
@@ -123,7 +128,7 @@
               <span class="tag">DFM/DFA</span>
               <span class="tag">Prototyping</span>
             </div>
-            <div class="card-cta">View project →</div>
+            <div class="card-cta">View project</div>
           </a>
 
           <!-- Project Card 2 -->
@@ -144,7 +149,7 @@
               <span class="tag">IMU &amp; GNSS</span>
               <span class="tag">Python</span>
             </div>
-            <div class="card-cta">View project →</div>
+            <div class="card-cta">View project</div>
           </a>
 
           <!-- Project Card 3 -->
@@ -165,12 +170,12 @@
               <span class="tag">Test Engineering</span>
               <span class="tag">Documentation</span>
             </div>
-            <div class="card-cta">View project →</div>
+            <div class="card-cta">View project</div>
           </a>
         </div>
 
         <!-- More projects -->
-        <h3 class="section-subtitle">More Projects</h3>
+        <h3 class="section-subtitle">More projects</h3>
         <div class="card-grid">
           <a href="kei-truck.html" class="card">
             <h3>Remote Control Kei Truck</h3>
@@ -183,7 +188,7 @@
               <span class="tag">CAD</span>
               <span class="tag">Build &amp; Test</span>
             </div>
-            <div class="card-cta">View project →</div>
+            <div class="card-cta">View project</div>
           </a>
 
           <a href="wind-turbine.html" class="card">
@@ -197,7 +202,7 @@
               <span class="tag">Circuits</span>
               <span class="tag">Mechatronics</span>
             </div>
-            <div class="card-cta">View project →</div>
+            <div class="card-cta">View project</div>
           </a>
 
           <a href="mfg-documentation.html" class="card">
@@ -211,7 +216,7 @@
               <span class="tag">Documentation</span>
               <span class="tag">Process Design</span>
             </div>
-            <div class="card-cta">View project →</div>
+            <div class="card-cta">View project</div>
           </a>
 
         </div>
@@ -221,8 +226,8 @@
     <!--========== EXPERIENCE ==========-->
     <section id="experience" class="section section-alt">
       <div class="container">
-        <div class="section-label">// 02</div>
-        <h2>Experience</h2>
+        <div class="section-label">Roles</div>
+        <h2>Experience.</h2>
 
         <div class="experience-list">
 
@@ -288,8 +293,8 @@
     <!--========== SKILLS ==========-->
 <section id="skills" class="section">
   <div class="container">
-    <div class="section-label">// 03</div>
-    <h2>Skills &amp; Tools</h2>
+    <div class="section-label">Practice</div>
+    <h2>Skills and tools.</h2>
     <p class="section-intro">
       A snapshot of the tools and disciplines I use across mechanical design,
       manufacturing engineering, technical program management, and embedded systems work.
@@ -440,13 +445,13 @@
     <!--========== CONTACT ==========-->
     <section id="contact" class="section section-alt">
       <div class="container">
-        <div class="section-label">// 04</div>
-        <h2>Get in Touch</h2>
+        <div class="section-label">Contact</div>
+        <h2>Get in touch.</h2>
         <p class="section-intro">
           I love learning new things and meeting new people. Let's connect!
         </p>
         <div class="contact-links">
-          <a href="mailto:e@ethansalazar.dev" class="btn primary">Email Me</a>
+          <a href="mailto:e@ethansalazar.dev" class="btn primary">Email me</a>
           <a href="https://www.linkedin.com/in/ethansalz/" class="btn outline" target="_blank" rel="noopener noreferrer">
             LinkedIn
           </a>
@@ -471,38 +476,6 @@
   <!-- Tiny inline script just to auto-set the year -->
   <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
     document.getElementById('year').textContent = new Date().getFullYear();
-
-    // Scroll-triggered fade-in animations
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('animate-in');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.1 });
-
-    // Observe cards, experience items, skill columns, about cards
-    document.querySelectorAll('.card, .experience-item, .skills-column, .about-card, .project-section, .project-sidebar-card').forEach(el => {
-      el.style.opacity = '0';
-      observer.observe(el);
-    });
-
-    // Scroll progress accent line (desktop only)
-    if (window.innerWidth > 768) {
-      const accentLine = (() => {
-        const el = document.createElement('div');
-        el.id = 'scroll-accent';
-        el.style.cssText = 'position:fixed;top:0;left:0;width:3px;height:0%;background:var(--accent);pointer-events:none;z-index:100;transition:height 0.05s linear;';
-        document.body.appendChild(el);
-        return el;
-      })();
-
-      window.addEventListener('scroll', () => {
-        const pct = window.scrollY / (document.documentElement.scrollHeight - window.innerHeight);
-        accentLine.style.height = (pct * 100) + '%';
-      }, { passive: true });
-    }
 
     // Active-section nav indicator: highlights the link for the section in view
     (function() {
